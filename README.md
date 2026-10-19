@@ -20,7 +20,7 @@
 
 I build things to find out whether I can. Some repos below are noob era experiments. Some are the real stuff. Right now I'm a SWE intern at Mutual of Omaha, a Fortune 300 company, and before that I did data engineering at Blackstone.
 
-I also run a tutoring center as CTO. 120+ students, 95% pass rate, $47K revenue last year. Those numbers mean more to me than any badge on this page.
+
 
 **Locked in right now:** FinAdvisor and Aura, the two biggest things I've shipped. ML systems that survive real data. APIs that stay up. Web that works for everyone who touches it.
 
